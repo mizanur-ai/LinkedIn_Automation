@@ -24,8 +24,7 @@
         -16
       ],
       "id": "6acb4ec5-b6c9-4c7a-a98c-db9709b5185b",
-      "name": "On form submission",
-      "webhookId": "3be4b35c-1c0e-4744-a057-8a8347239a6a"
+      "name": "On form submission"
     },
     {
       "parameters": {
@@ -46,7 +45,7 @@
     },
     {
       "parameters": {
-        "person": "kqwNBVaCL-",
+        "person": "",
         "text": "={{ $json.output }}",
         "additionalFields": {}
       },
@@ -57,13 +56,7 @@
         -16
       ],
       "id": "e6e215c0-d58a-4234-bfc0-42441f898d74",
-      "name": "Create a post",
-      "credentials": {
-        "linkedInOAuth2Api": {
-          "id": "Ehmanfi5RQhbT9gA",
-          "name": "LinkedIn account 44"
-        }
-      }
+      "name": "Create a post"
     },
     {
       "parameters": {
@@ -82,16 +75,9 @@
         192
       ],
       "id": "ea3fe064-5459-4c31-909f-888ba1d28cbe",
-      "name": "OpenAI Chat Model",
-      "credentials": {
-        "openAiApi": {
-          "id": "iANBov6Jmz4lseKh",
-          "name": "Open_Paid"
-        }
-      }
+      "name": "OpenAI Chat Model"
     }
   ],
-  "pinData": {},
   "connections": {
     "On form submission": {
       "main": [
@@ -131,12 +117,5 @@
   "settings": {
     "executionOrder": "v1",
     "availableInMCP": false
-  },
-  "versionId": "a270bd84-be92-4998-bba3-1cb514cfb934",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "5f00bba974abf03cb5183d4d65f8a9645a781b04770df6a7d08284fca87d50b3"
-  },
-  "id": "niUiQAybcqEB00Rr",
-  "tags": []
+  }
 }
